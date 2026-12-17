@@ -159,7 +159,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
         <div className="space-y-2 pt-1">
           <h4 className={`text-sm font-bold ${darkMode ? 'text-slate-100' : 'text-slate-800'}`}>অ্যাপ সম্পর্কিত তথ্য</h4>
           <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-            <strong>ইসলামিক অ্যাপ (নূরুল ইসলাম)</strong> একটি আন্তর্জাতিক মানের প্রফেশনাল ইসলামিক প্ল্যাটফর্ম যেখানে পূর্ণাঙ্গ কুরআন মাজিদ, নির্ভরযোগ্য হাদিস, দৈনন্দিন দোয়া, ডিজিটাল তসবীহ ও বাংলাদেশসহ বিশ্বের সকল অঞ্চলের নিখুঁত নামাজের ওয়াক্ত ও কিবলা কম্পাস অন্তর্ভুক্ত।
+            <strong>MRIS Islamic</strong> একটি আন্তর্জাতিক মানের প্রফেশনাল ইসলামিক প্ল্যাটফর্ম যেখানে পূর্ণাঙ্গ কুরআন মাজিদ, নির্ভরযোগ্য হাদিস, দৈনন্দিন দোয়া, ডিজিটাল তসবীহ ও বাংলাদেশসহ বিশ্বের সকল অঞ্চলের নিখুঁত নামাজের ওয়াক্ত ও কিবলা কম্পাস অন্তর্ভুক্ত।
           </p>
           <div className="flex items-center gap-2 text-[11px] text-emerald-600 dark:text-emerald-400 pt-1 font-semibold">
             <Shield className="w-3.5 h-3.5" />

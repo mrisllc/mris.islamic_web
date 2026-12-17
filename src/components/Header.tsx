@@ -144,7 +144,7 @@ export const Header: React.FC<HeaderProps> = ({
               </button>
             </div>
 
-            {/* Center: [Logo] + ইসলামিক অ্যাপ */}
+            {/* Center: [Logo] + MRIS Islamic */}
             <div 
               id="header-center-branding"
               className="flex items-center gap-2 cursor-pointer select-none truncate"
@@ -157,8 +157,8 @@ export const Header: React.FC<HeaderProps> = ({
               </div>
               <div className="text-left truncate">
                 <h1 className="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-1.5 truncate">
-                  <span>ইসলামিক অ্যাপ</span>
-                  <span className="text-[11px] font-normal opacity-80 hidden lg:inline">• নূরুল ইসলাম</span>
+                  <span>MRIS Islamic</span>
+                  <span className="text-[11px] font-normal opacity-80 hidden lg:inline">• ইসলামিক অ্যাপ</span>
                 </h1>
                 <p className={`text-[10px] sm:text-xs font-medium leading-none truncate ${darkMode ? 'text-emerald-300/80' : 'text-emerald-100/90'}`}>
                   {hijriDate}
@@ -283,9 +283,9 @@ export const Header: React.FC<HeaderProps> = ({
                   <Compass className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-extrabold text-base leading-tight">ইসলামিক অ্যাপ</h3>
+                  <h3 className="font-extrabold text-base leading-tight">MRIS Islamic</h3>
                   <p className={`text-xs ${darkMode ? 'text-emerald-300' : 'text-emerald-100'}`}>
-                    নূরুল ইসলাম • সর্বাঙ্গীন দ্বীনি প্ল্যাটফর্ম
+                    সর্বাঙ্গীন দ্বীনি প্ল্যাটফর্ম
                   </p>
                 </div>
               </div>
@@ -374,7 +374,7 @@ export const Header: React.FC<HeaderProps> = ({
                 </button>
               </div>
               <p className="text-[10px] text-slate-400 text-center mt-3">
-                নূরুল ইসলাম ইসলামিক অ্যাপ • সর্বস্বত্ব সংরক্ষিত
+                MRIS Islamic • ওপেন-সোর্স ইসলামিক ওয়েব অ্যাপ
               </p>
             </div>
 
