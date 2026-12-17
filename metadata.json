@@ -1,0 +1,6 @@
+{
+  "name": "Islamic Greeting App",
+  "description": "An elegant greeting application in Bengali featuring daily verses, prayers, and interactive tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
